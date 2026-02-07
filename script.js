@@ -75,17 +75,8 @@ function noMover() {
     const x = Math.floor(Math.random() * (maxX - 20)) + 10;
     const y = Math.floor(Math.random() * (maxY - minY)) + minY;
 
-    // IMPORTANT: Clear all transforms and set fresh positioning
-    button.style.position = 'fixed';
     button.style.left = x + 'px';
     button.style.top = y + 'px';
-    button.style.right = 'auto';     // Clear any right positioning
-    button.style.bottom = 'auto';    // Clear any bottom positioning
-    button.style.transform = 'none'; // Clear transforms
-    button.style.zIndex = '999';
-    button.style.margin = '0';       // Clear any margins
-
-    console.log('Button moved to: x=' + x + ', y=' + y + ', Window size: ' + window.innerWidth + 'x' + window.innerHeight);
 }
 
 
