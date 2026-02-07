@@ -1,0 +1,203 @@
+/* ===== GLOBAL ===== */
+body {
+    background-image: url(background.avif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+
+    font-family: 'Poppins';
+    cursor: url('https://cur.cursors-4u.net/symbols/sym-1/sym49.cur'), auto;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+    position: relative;
+    width: 950px;
+    height: 550px;
+}
+
+/* ===== TYPING TEXT ===== */
+#typing-text {
+    font-family: 'Pacifico', cursive;
+    font-size: 48px;
+    color: #6c8c5c;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+
+    text-align: center;
+    padding: 20px;
+
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: black;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== BUTTONS ===== */
+.buttons {
+    position: fixed;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-100%);
+    z-index: 200;
+    display: none;
+}
+
+.btn-yes {
+    background-image: url('yesbtn.png');
+    font-size: larger;
+    width: 200px;
+    height: 80px;
+    border: none;
+    padding: 0;
+    color: black;
+    font-weight: 900;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+}
+
+.btn-yes:hover {
+    transform: scale(1.2);
+    filter: brightness(1.2);
+    box-shadow: 0 5px 20px rgba(108, 140, 92, 0.6);
+}
+
+
+.btn-no {
+    background-image: url('nobtn.jpeg');
+    position: fixed;
+    bottom: 40px;
+    left: 50%;
+    margin-left: 10px;
+    /* Small gap between buttons */
+    width: 100px;
+    height: 50px;
+    border: none;
+    padding: 0;
+    color: white;
+    font-weight: 900;
+    font-size: larger;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    z-index: 200;
+    display: none;
+}
+
+/* ===== CENTER  ===== */
+#valentine {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px;
+    z-index: 10;
+    font-family: 'Pacifico', cursive;
+    font-size: 36px;
+    color: #6c8c5c;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: black;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.pulse-word {
+    display: inline-block;
+    animation: rainbow-pulse 5s ease-in-out infinite;
+}
+
+@keyframes rainbow-pulse {
+
+    0%,
+    100% {
+        color: #6c8c5c;
+        transform: scale(1);
+    }
+
+    25% {
+        color: #6c8c5c;
+        transform: scale(1.1);
+    }
+
+    50% {
+        color: #6c8c5c;
+        transform: scale(1.2);
+    }
+
+    75% {
+        color: #6c8c5c;
+        transform: scale(1.1);
+    }
+}
+
+/* ===== TOP ROW ===== */
+#naenae1 {
+    position: absolute;
+    top: 0;
+    left: 10%;
+    width: 150px;
+}
+
+#naenae2 {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+}
+
+#naenae3 {
+    position: absolute;
+    top: 0;
+    right: 10%;
+    width: 150px;
+}
+
+/* ===== BOTTOM ROW ===== */
+#naenae4 {
+    position: absolute;
+    bottom: 0;
+    left: 10%;
+    width: 150px;
+}
+
+#naenae5 {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+}
+
+#naenae6 {
+    position: absolute;
+    bottom: 0;
+    right: 10%;
+    width: 150px;
+}
+
+/* ===== SIDES ===== */
+#naenae7 {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 150px;
+}
+
+#naenae8 {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 150px;
+}
